@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.pyc
+Stock_Dad_token.txt
